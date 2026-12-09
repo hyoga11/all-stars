@@ -1,6 +1,7 @@
 # 个人资源收藏
 
 > 自用的 GitHub 星标仓库整理与分类，方便检索、重装和二次收藏。
+> 
 > 分类按用途划分，每个条目包含：序号、项目地址、类型 / 用途、一句话简介、适用平台 / 场景。
 
 ## 目录
@@ -8,7 +9,7 @@
 - [GitHub 相关](#github-相关)
 - [iOS 越狱 · 侧载](#ios-越狱-侧载)
 - [Mac 软件](#mac-软件)
-- [Quanx · 去广告规则](#quanx-去广告规则)
+- [QuantumultX规则 · 去广告](#QuantumultX规则-去广告)
 - [Steam Deck · 游戏](#steam-deck-游戏)
 - [Windows 工具](#windows-工具)
 - [安卓 · 模块](#安卓-模块)
@@ -19,7 +20,7 @@
 - [学习资料](#学习资料)
 - [阅读 · 小说](#阅读-小说)
 
-> 合计：36 个项目
+> 合计：41 个项目
 
 ---
 
@@ -33,22 +34,23 @@
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- |
-| 1 | [iloader](https://github.com/nab138/iloader) | IPA工具 | 让未越狱软件，安装多个IPA文件。易用的 iOS 侧载工具（sideloader） | iOS，TypeScript |
-| 2 | [misaka](https://github.com/straight-tamago/misaka) | 越狱工具 | iOS & tvOS 定制工具，支持 KFD & MDC | iOS / tvOS，CSS |
-| 3 | [TrollMisaka](https://github.com/straight-tamago/TrollMisaka) | 越狱工具 | KFD / MDC 相关越狱定制工具集 | iOS |
-| 4 | [TrollStore](https://github.com/opa334/TrollStore) | 永久签名 | 可在越狱环境外永久安装 IPA、授予任意权限的 TrollStore | iOS，Objective-C |
+| 1 | [iloader](https://github.com/nab138/iloader) | IPA工具 | iloader 让未越狱软件，安装多个IPA文件。易用的 iOS 侧载工具（sideloader） | iOS，TypeScript |
+| 2 | [misaka](https://github.com/straight-tamago/misaka) | 越狱工具 | misaka iOS & tvOS 定制工具，支持 KFD & MDC | iOS / tvOS，CSS |
+| 3 | [TrollMisaka](https://github.com/straight-tamago/TrollMisaka) | 巨魔越狱 | TrollMisaka可以安装巨魔商店。KFD / MDC 相关越狱定制工具集 | iOS |
+| 4 | [TrollStore](https://github.com/opa334/TrollStore) | 巨魔商店 | 可在越狱环境外永久安装 IPA、授予任意权限的 TrollStore | iOS，Objective-C |
 
 ## Mac 软件
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- |
-| 1 | [Adobe-Downloader](https://github.com/X1a0He/Adobe-Downloader) | Adobe 应用 | macOS Adobe 应用下载与安装器 | macOS，Swift |
+| 1 | [Adobe-Downloader](https://github.com/X1a0He/Adobe-Downloader) | Adobe下载 | macOS平台 Adobe 系类 应用下载与安装器、破解 | macOS，Swift |
 | 2 | [awesome-mac](https://github.com/jaywcjlove/awesome-mac) | Mac软件清单 | 高质量 macOS 软件与工具的分类收集清单，便于检索 | 清单资源，Swift |
-| 3 | [EasyPubMac](https://github.com/Ernest53/EasyPubMac) | TXT转EPUB | 原生 macOS TXT 转 EPUB 工具，支持自定义封面与 DMG 打包 | macOS，Objective-C |
+| 3 | [EasyPubMac](https://github.com/Ernest53/EasyPubMac) | TXT转EPUB | 原生 macOS端TXT 转 EPUB 工具，支持自定义封面与 DMG 打包 | macOS，Objective-C |
 | 4 | [MessAuto](https://github.com/LeeeSe/MessAuto) | Mac验证码工具 | 自动提取 Mac 平台短信与邮箱（iMessage / Mail）里的 2FA 验证码 | macOS，Rust |
-| 5 | [WaifuX](https://github.com/jipika/WaifuX) | 壁纸工具 | macOS 壁纸 / 动态壁纸 / 番剧资源（Wallhaven · MotionBG · Anime） | macOS，Swift |
+| 5 | [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder)| 屏幕录制 | 基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具 | macOS |
+| 6 | [WaifuX](https://github.com/jipika/WaifuX) | 壁纸工具 | macOS 壁纸 / 动态壁纸 / 番剧资源（Wallhaven · MotionBG · Anime） | macOS，Swift |
 
-## Quanx · 去广告规则
+## QuantumultX规则· 去广告
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- |
@@ -57,6 +59,7 @@
 | 3 | [Profiles2wmsxwdsh](https://github.com/wmsxwdsh/Profiles2wmsxwdsh) | Quanx规则 | 搜集多方大神的 Quantumult X / Surge 懒人配置，学习模仿后融会贯通 | 去广告/ iOS |
 | 4 | [Script](https://github.com/NobyDa/Script) | Quanx规则 | NobyDa的基于多款优秀 iOS 代理工具（Surge、Quantumult X 等）的脚本能力 | 去广告/ iOS |
 
+
 ## Steam Deck · 游戏
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
@@ -64,13 +67,15 @@
 | 1 | [Decky-Framagen](https://github.com/xXJSONDeruloXx/Decky-Framagen) | Steamdeck插件 | Steam Deck 插件，在游戏模式下应用 Optiscaler 超分与帧生成 Mod | Steam Deck，Decky 插件，Python |
 | 2 | [Freedeck](https://github.com/panyiwei-home/Freedeck) | Steamdeck插件 | 学习版游戏一站式平台 | Steam Deck / PC，Python |
 | 3 | [FUT-Trader](https://github.com/ckalgos/FUT-Trader) | FIFA UT 工具 | FIFA UT 网页端交易助手，自动挂卖球员，带验证码求解 | Web，JavaScript |
+| 4 | [GoldHEN_Cheat_Repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository) | PS4金手指 | PS4GoldHEN金手指 | 金手指 |
 
 ## Windows 工具
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- |
-| 1 | [HEU_KMS_Activator](https://github.com/zbezej/HEU_KMS_Activator) | KMS激活 | Windows / Office KMS 激活工具 | Windows |
-
+| 1 | [HEU_KMS_Activator](https://github.com/zbezej/HEU_KMS_Activator) | KMS激活 | HEU KMS Activator，Windows / Office KMS 激活工具 | Windows |
+| 2 | [Ditto](https://github.com/sabrogden/Ditto)| 粘贴板 | Windows端的粘贴板插件 | Windows |
+| 3 | [qttabbar](https://github.com/indiff/qttabbar) | 资源管理器插件 | 使Windows资源管理器实现多标签页，空白返回等功能 | Windows |
 ## 安卓 · 模块
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
@@ -82,16 +87,17 @@
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- |
 | 1 | [marktext](https://github.com/marktext/marktext) | Markdown 编辑器 | 简洁优雅的 Markdown 编辑器，支持 Linux / macOS / Windows | 全平台，TypeScript |
+| 2 | [card-design-generator](https://github.com/Susie-Meow/card-design-generator) | 公交卡面制作| 电子卡封面制作| 在线 |
 
 ## 播放软件（视频 / B站 / IPTV）
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- |
-| 1 | [aptv](https://github.com/Kimentanm/aptv) | IPTV 播放器 | 用于播放 m3u8 / IPTV 直播文件的工具 | IPTV |
-| 2 | [BBLL](https://github.com/xiaye13579/BBLL) | B站TV版 | 第三方哔哩哔哩客户端 | 全平台 |
+| 1 | [aptv](https://github.com/Kimentanm/aptv) | IPTV 播放器 | aptv，用于播放 m3u8 / IPTV 直播文件的工具 | IPTV |
+| 2 | [BBLL](https://github.com/xiaye13579/BBLL) | B站TV版 | BBLL，第三方哔哩哔哩客户端 | 全平台 |
 | 3 | [bilibiliv1.6.6-repair](https://github.com/qidian55/bilibiliv1.6.6-repair) | B站TV版 | 尝试修复经典的哔哩哔哩 TV 1.6.6 版本 | Android TV，Smali |
-| 4 | [MyDouyin](https://github.com/margbug01/MyDouyin) | 聚合播放器 | 开源原生抖音桌面客户端 & 红果短剧电脑版，支持引力场、原生硬解不写盘、流式解密、弹幕评论 | macOS / Windows，Go |
-| 5 | [zyfun](https://github.com/Hiram-Wong/zyfun) | 聚合播放器 | 跨平台桌面端视频资源播放器，免费高颜值 | 桌面端，TypeScript |
+| 4 | [MyDouyin](https://github.com/margbug01/MyDouyin) | 聚合播放器 | MyDouyin，开源原生抖音 & 红果 & TVBOX 等多合一桌面客户端 | macOS / Windows，Go |
+| 5 | [zyfun](https://github.com/Hiram-Wong/zyfun) | 聚合播放器 | zyfun，跨平台桌面端视频资源播放器，免费高颜值 | 桌面端，TypeScript |
 
 ## 动漫 · 番剧
 
@@ -110,13 +116,15 @@
 | 1 | [clashmi](https://github.com/KaringX/clashmi) | 代理客户端 | 又一款mihomo核心的代理工具，基于 flutter 的 mihomo(clash.meta) 图形用户界面。 | 全平台，Dart |
 | 2 | [FIClash](https://github.com/concord-net/FIClash) | 代理客户端 | 基于 ClashMeta 的多平台代理客户端，简洁易用、开源无广告 | 全平台，Dart |
 | 3 | [hosts](https://github.com/ineo6/hosts) | hosts | GitHub 最新 hosts，解决图片不显示、加速网页浏览 | 全平台，定期更新 |
-| 4 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | hosts管理 | hosts 配置快速切换与管理工具 | 全平台，TypeScript |
+| 4 | [NatTypeTester](https://github.com/HMBSbige/NatTypeTester)| NAT测试 | 测试当前网络的 NAT 类型（STUN） | 全平台 |
+| 5 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | hosts管理 | hosts 配置快速切换与管理工具 | 全平台，TypeScript |
+| 6 | [飞鸟云](https://github.com/feiniaoyun/feiniaoyun) | 机场 | 飞鸟云，便宜、不稳定 | 全平台 |
 
 ## 学习资料
 
 | 序号 | 项目 | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- |
-| 1 | [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) | 教材资料 | 收录小初高及大学 PDF 教材 | 资料合集 |
+| 1 | [小初教材](https://github.com/TapXWorld/ChinaTextbook) | 教材资料 | 收录小初高及大学 PDF 教材 | 资料合集 |
 
 ## 阅读 · 小说
 
