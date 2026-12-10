@@ -53,7 +53,7 @@
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [Ditto](https://github.com/sabrogden/Ditto) | [![GitHub stars](https://img.shields.io/github/stars/sabrogden/Ditto)](https://github.com/sabrogden/Ditto) | 粘贴板 | Windows端的粘贴板插件 | Windows |
-| 2 | [HEU_KMS_Activator](https://github.com/zbezej/HEU_KMS_Activator) | [![GitHub stars](https://img.shields.io/github/stars/zbezej/HEU_KMS_Activator)](https://github.com/zbezej/HEU_KMS_Activator) | KMS激活 | HEU KMS Activator，Windows / Office KMS 激活工具 | Windows |
+| 2 | [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) | [![GitHub stars](https://img.shields.io/github/stars/zbezj/HEU_KMS_Activator)](https://github.com/zbezj/HEU_KMS_Activator) | KMS激活 | HEU KMS Activator，Windows / Office KMS 激活工具 | Windows |
 | 3 | [localsend](https://github.com/localsend/localsend) | [![GitHub stars](https://img.shields.io/github/stars/localsend/localsend)](https://github.com/localsend/localsend) | 文件传输 | 开源跨平台局域网文件传输工具，AirDrop替代方案 | Windows / macOS / Android / iOS |
 | 4 | [mactype](https://github.com/snowie2000/mactype) | [![GitHub stars](https://img.shields.io/github/stars/snowie2000/mactype)](https://github.com/snowie2000/mactype) | 字体渲染 | Better font rendering for Windows，改善Windows字体显示效果 | Windows，C++ |
 | 5 | [MPC‑BE](https://github.com/Aleksoid1978/MPC-BE) | [![GitHub stars](https://img.shields.io/github/stars/Aleksoid1978/MPC-BE)](https://github.com/Aleksoid1978/MPC-BE) | 媒体播放器 | Windows 通用音视频播放器，启动快、纯净无广告 | Windows，C |
@@ -70,7 +70,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 1 | [aptv](https://github.com/Kimentanm/aptv) | [![GitHub stars](https://img.shields.io/github/stars/Kimentanm/aptv)](https://github.com/Kimentanm/aptv) | IPTV 播放器 | aptv，用于播放 m3u8 / IPTV 直播文件的工具 | IPTV |
 | 2 | [BBLL](https://github.com/xiaye13579/BBLL) | [![GitHub stars](https://img.shields.io/github/stars/xiaye13579/BBLL)](https://github.com/xiaye13579/BBLL) | B站TV版 | BBLL，第三方哔哩哔哩客户端 | 全平台 |
-| 3 | [bilibiliv1.6.6‑repair](https://github.com/qidian55/bilibiliv1.6.6-repair) | [![GitHub stars](https://img.shields.io/github/stars/qidian55/bilibiliv1.6.6-repair)](https://github.com/qidian55/bilibiliv1.6.6-repair) | B站TV版 | 尝试修复经典的哔哩哔哩 TV 1.6.6 版本 | Android TV，Smali |
+| 3 | [bilibiliv1.6.6‑repair](https://github.com/qidian55/bilibilitv1.6.6-repair) | [![GitHub stars](https://img.shields.io/github/stars/qidian55/bilibilitv1.6.6-repair)](https://github.com/qidian55/bilibilitv1.6.6-repair) | B站TV版 | 尝试修复经典的哔哩哔哩 TV 1.6.6 版本 | Android TV，Smali |
 | 4 | [MyDouyin](https://github.com/margbug01/MyDouyin) | [![GitHub stars](https://img.shields.io/github/stars/margbug01/MyDouyin)](https://github.com/margbug01/MyDouyin) | 聚合播放器 | MyDouyin，开源原生抖音 & 红果 & TVBOX 等多合一桌面客户端 | macOS / Windows，Go |
 | 5 | [zyfun](https://github.com/Hiram-Wong/zyfun) | [![GitHub stars](https://img.shields.io/github/stars/Hiram-Wong/zyfun)](https://github.com/Hiram-Wong/zyfun) | 聚合播放器 | zyfun，跨平台桌面端视频资源播放器，免费高颜值 | 桌面端，TypeScript |
 
@@ -95,7 +95,7 @@
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [ChatGPT‑Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) | [![GitHub stars](https://img.shields.io/github/stars/rockbenben/ChatGPT-Shortcut)](https://github.com/rockbenben/ChatGPT-Shortcut) | AI提示词 | 多模型通用提示词快捷库，大量现成优质Prompt | 网页/浏览器脚本 |
-| 2 | [LangGPT](https://github.com/yaojingang/LangGPT) | [![GitHub stars](https://img.shields.io/github/stars/yaojingang/LangGPT)](https://github.com/yaojingang/LangGPT) | AI提示词 | 结构化提示词编写框架，标准化生成高质量prompt | GitHub，文档 |
+| 2 | [LangGPT](https://github.com/langgptai/LangGPT) | [![GitHub stars](https://img.shields.io/github/stars/langgptai/LangGPT)](https://github.com/langgptai/LangGPT) | AI提示词 | 结构化提示词编写框架，标准化生成高质量prompt | GitHub，文档 |
 | 3 | [yao‑open‑prompts](https://github.com/yaojingang/yao-open-prompts) | [![GitHub stars](https://img.shields.io/github/stars/yaojingang/yao-open-prompts)](https://github.com/yaojingang/yao-open-prompts) | AI提示词 | 双语开源提示词合集，拿来即可直接使用 | GitHub，Markdown |
 
 ## 网络加速 · Hosts · 代理
@@ -103,7 +103,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 1 | [clashmi](https://github.com/KaringX/clashmi) | [![GitHub stars](https://img.shields.io/github/stars/KaringX/clashmi)](https://github.com/KaringX/clashmi) | 代理客户端 | 又一款mihomo核心的代理工具，基于 flutter 的 mihomo(clash.meta) 图形用户界面。 | 全平台，Dart |
 | 2 | [fancyss](https://github.com/hq450/fancyss) | [![GitHub stars](https://img.shields.io/github/stars/hq450/fancyss)](https://github.com/hq450/fancyss) | 路由器代理 | 为基于 asuswrt/merlin 的路由器提供代理工具 | 路由器，Shell |
-| 3 | [FIClash](https://github.com/concord-net/FIClash) | [![GitHub stars](https://img.shields.io/github/stars/concord-net/FIClash)](https://github.com/concord-net/FIClash) | 代理客户端 | 基于 ClashMeta 的多平台代理客户端，简洁易用、开源无广告 | 全平台，Dart |
+| 3 | [FIClash](https://github.com/concord-net/FlClash) | [![GitHub stars](https://img.shields.io/github/stars/concord-net/FlClash)](https://github.com/concord-net/FlClash) | 代理客户端 | 基于 ClashMeta 的多平台代理客户端，简洁易用、开源无广告 | 全平台，Dart |
 | 4 | [google-ips](https://github.com/justjavac/google-ips) | [![GitHub stars](https://img.shields.io/github/stars/justjavac/google-ips)](https://github.com/justjavac/google-ips) | IP库 | Google 全球 IP 地址库，按国家/地区整理并提供 npm 查询 API | 全平台，TypeScript |
 | 5 | [hosts](https://github.com/ineo6/hosts) | [![GitHub stars](https://img.shields.io/github/stars/ineo6/hosts)](https://github.com/ineo6/hosts) | hosts | GitHub 最新 hosts，解决图片不显示、加速网页浏览 | 全平台，定期更新 |
 | 6 | [NatTypeTester](https://github.com/HMBSbige/NatTypeTester) | [![GitHub stars](https://img.shields.io/github/stars/HMBSbige/NatTypeTester)](https://github.com/HMBSbige/NatTypeTester) | NAT测试 | 测试当前网络的 NAT 类型（STUN） | 全平台 |
@@ -132,7 +132,7 @@
 ## 游戏（Steam Deck/金手指）
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Decky‑Framagen](https://github.com/xXJSONDeruloXx/Decky-Framagen) | [![GitHub stars](https://img.shields.io/github/stars/xXJSONDeruloXx/Decky-Framagen)](https://github.com/xXJSONDeruloXx/Decky-Framagen) | Steamdeck插件 | Steam Deck 插件，在游戏模式下应用 Optiscaler 超分与帧生成 Mod | Steam Deck，Decky 插件，Python |
+| 1 | [Decky‑Framagen](https://github.com/xXJSONDeruloXx/Decky-Framegen) | [![GitHub stars](https://img.shields.io/github/stars/xXJSONDeruloXx/Decky-Framegen)](https://github.com/xXJSONDeruloXx/Decky-Framegen) | Steamdeck插件 | Steam Deck 插件，在游戏模式下应用 Optiscaler 超分与帧生成 Mod | Steam Deck，Decky 插件，Python |
 | 2 | [Freedeck](https://github.com/panyiwei-home/Freedeck) | [![GitHub stars](https://img.shields.io/github/stars/panyiwei-home/Freedeck)](https://github.com/panyiwei-home/Freedeck) | Steamdeck插件 | 学习版游戏一站式平台 | Steam Deck / PC，Python |
 | 3 | [FUT‑Trader](https://github.com/ckalgos/FUT-Trader) | [![GitHub stars](https://img.shields.io/github/stars/ckalgos/FUT-Trader)](https://github.com/ckalgos/FUT-Trader) | FIFA UT 工具 | FIFA UT 网页端交易助手，自动挂卖球员，带验证码求解 | Web，JavaScript |
 | 4 | [GoldHEN_Cheat_Repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository) | [![GitHub stars](https://img.shields.io/github/stars/GoldHEN/GoldHEN_Cheat_Repository)](https://github.com/GoldHEN/GoldHEN_Cheat_Repository) | PS4金手指 | PS4GoldHEN金手指 | 金手指 |
