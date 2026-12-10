@@ -20,14 +20,14 @@
 - [游戏（Steam Deck/金手指）](#游戏steam-deck金手指)
 - [阅读 · 小说](#阅读--小说)
 
-> 合计：59 个项目
+> 合计：60 个项目
 
 ---
 
 ## GitHub 相关
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [github-chinese](https://github.com/maboloshi/github-chinese) | [![GitHub stars](https://img.shields.io/github/stars/maboloshi/github-chinese)](https://github.com/maboloshi/github-chinese) | 汉化 | 网页版GitHub汉化功能，把界面翻译成中文，浏览器需安装Tampermonkey使用此脚本 | 浏览器 |
+| 1 | [github-chinese](https://github.com/maboloshi/github-chinese) | [![GitHub stars](https://img.shields.io/github/stars/maboloshi/github-chinese)](https://github.com/maboloshi/github-chinese) | GitHub汉化 | 网页版GitHub汉化功能，把界面翻译成中文，浏览器需安装Tampermonkey使用此脚本 | 浏览器 |
 | 2 | [HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | [![GitHub stars](https://img.shields.io/github/stars/521xueweihan/HelloGitHub)](https://github.com/521xueweihan/HelloGitHub) | GitHub汇总 | 分享有趣、入门级开源项目，发掘优质开源仓库 | GitHub网页 |
 
 ## iOS 越狱 · 侧载
@@ -44,8 +44,8 @@
 | 1 | [Adobe‑Downloader](https://github.com/X1a0He/Adobe-Downloader) | [![GitHub stars](https://img.shields.io/github/stars/X1a0He/Adobe-Downloader)](https://github.com/X1a0He/Adobe-Downloader) | Adobe下载 | macOS平台 Adobe 系类 应用下载与安装器、破解 | macOS |
 | 2 | [AirBattery](https://github.com/lihaoyun6/AirBattery) | [![GitHub stars](https://img.shields.io/github/stars/lihaoyun6/AirBattery)](https://github.com/lihaoyun6/AirBattery) | 电量工具 | 在Mac上获取你所有设备的电量信息并显示在Dock / 状态栏 / 小组件上 | macOS |
 | 3 | [awesome‑mac](https://github.com/jaywcjlove/awesome-mac) | [![GitHub stars](https://img.shields.io/github/stars/jaywcjlove/awesome-mac)](https://github.com/jaywcjlove/awesome-mac) | Mac软件清单 | 高质量 macOS 软件与工具的分类收集清单，便于检索 | 清单资源 |
-| 4 | [EasyPubMac](https://github.com/Ernest53/EasyPubMac) | [![GitHub stars](https://img.shields.io/github/stars/Ernest53/EasyPubMac)](https://github.com/Ernest53/EasyPubMac) | TXT转EPUB | 原生 macOS端TXT 转 EPUB 工具，支持自定义封面与 DMG 打包 | macOS，Objective‑C |
-| 5 | [MessAuto](https://github.com/LeeeSe/MessAuto) | [![GitHub stars](https://img.shields.io/github/stars/LeeeSe/MessAuto)](https://github.com/LeeeSe/MessAuto) | Mac验证码工具 | 自动提取 Mac 平台短信与邮箱（iMessage / Mail）里的 2FA 验证码 | macOS，Rust |
+| 4 | [EasyPubMac](https://github.com/Ernest53/EasyPubMac) | [![GitHub stars](https://img.shields.io/github/stars/Ernest53/EasyPubMac)](https://github.com/Ernest53/EasyPubMac) | TXT转EPUB | 原生 macOS端TXT 转 EPUB 工具，支持自定义封面与 DMG 打包 | macOS |
+| 5 | [MessAuto](https://github.com/LeeeSe/MessAuto) | [![GitHub stars](https://img.shields.io/github/stars/LeeeSe/MessAuto)](https://github.com/LeeeSe/MessAuto) | Mac验证码工具 | 自动提取 Mac 平台短信与邮箱（iMessage / Mail）里的 2FA 验证码 | macOS |
 | 6 | [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) | [![GitHub stars](https://img.shields.io/github/stars/lihaoyun6/QuickRecorder)](https://github.com/lihaoyun6/QuickRecorder) | 屏幕录制 | 基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具 | macOS |
 | 7 | [WaifuX](https://github.com/jipika/WaifuX) | [![GitHub stars](https://img.shields.io/github/stars/jipika/WaifuX)](https://github.com/jipika/WaifuX) | 壁纸工具 | macOS 壁纸 / 动态壁纸 / 番剧资源（Wallhaven · MotionBG · Anime） | macOS |
 
@@ -86,10 +86,10 @@
 ## 去广告（QuantumultX规则）
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [ddgksf2013](https://github.com/ddgksf2013/ddgksf2013) | [![GitHub stars](https://img.shields.io/github/stars/ddgksf2013/ddgksf2013)](https://github.com/ddgksf2013/ddgksf2013) | Quanx规则 | 墨鱼去广告计划：QuantumultX / 去开屏广告 / 应用净化 / 会员解锁 / Shadowrocket / Clash / AdBlock 等配置与规则 | 去广告/ iOS |
-| 2 | [ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | [![GitHub stars](https://img.shields.io/github/stars/blackmatrix7/ios_rule_script)](https://github.com/blackmatrix7/ios_rule_script) | Quanx规则 | blackmatrix7的分流规则、重写规则及脚本，适配多款 iOS 代理工具 | 去广告/ iOS |
-| 3 | [Profiles2wmsxwdsh](https://github.com/wmsxwdsh/Profiles2wmsxwdsh) | [![GitHub stars](https://img.shields.io/github/stars/wmsxwdsh/Profiles2wmsxwdsh)](https://github.com/wmsxwdsh/Profiles2wmsxwdsh) | Quanx规则 | 搜集多方大神的 Quantumult X / Surge 懒人配置，学习模仿后融会贯通 | 去广告/ iOS |
-| 4 | [Script](https://github.com/NobyDa/Script) | [![GitHub stars](https://img.shields.io/github/stars/NobyDa/Script)](https://github.com/NobyDa/Script) | Quanx规则 | NobyDa的基于多款优秀 iOS 代理工具（Surge、Quantumult X 等）的脚本能力 | 去广告/ iOS |
+| 1 | [ddgksf2013](https://github.com/ddgksf2013/ddgksf2013) | [![GitHub stars](https://img.shields.io/github/stars/ddgksf2013/ddgksf2013)](https://github.com/ddgksf2013/ddgksf2013) | Quanx规则 | 墨鱼去广告计划：QuantumultX / 去开屏广告 / 应用净化 / 会员解锁 / Shadowrocket / Clash / AdBlock 等配置与规则 | iOS |
+| 2 | [ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | [![GitHub stars](https://img.shields.io/github/stars/blackmatrix7/ios_rule_script)](https://github.com/blackmatrix7/ios_rule_script) | Quanx规则 | blackmatrix7的分流规则、重写规则及脚本，适配多款 iOS 代理工具 | iOS |
+| 3 | [Profiles2wmsxwdsh](https://github.com/wmsxwdsh/Profiles2wmsxwdsh) | [![GitHub stars](https://img.shields.io/github/stars/wmsxwdsh/Profiles2wmsxwdsh)](https://github.com/wmsxwdsh/Profiles2wmsxwdsh) | Quanx规则 | 搜集多方大神的 Quantumult X / Surge 懒人配置，学习模仿后融会贯通 | iOS |
+| 4 | [Script](https://github.com/NobyDa/Script) | [![GitHub stars](https://img.shields.io/github/stars/NobyDa/Script)](https://github.com/NobyDa/Script) | Quanx规则 | NobyDa的基于多款优秀 iOS 代理工具（Surge、Quantumult X 等）的脚本能力 | iOS |
 
 ## 人工智能 · AI提示词
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
@@ -132,17 +132,18 @@
 ## 游戏（Steam Deck/金手指）
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Decky‑Framagen](https://github.com/xXJSONDeruloXx/Decky-Framegen) | [![GitHub stars](https://img.shields.io/github/stars/xXJSONDeruloXx/Decky-Framegen)](https://github.com/xXJSONDeruloXx/Decky-Framegen) | Steamdeck插件 | Steam Deck 插件，在游戏模式下应用 Optiscaler 超分与帧生成 Mod | Steam Deck，Decky 插件 |
+| 1 | [Decky‑Framagen](https://github.com/xXJSONDeruloXx/Decky-Framegen) | [![GitHub stars](https://img.shields.io/github/stars/xXJSONDeruloXx/Decky-Framegen)](https://github.com/xXJSONDeruloXx/Decky-Framegen) | Steamdeck插件 | Steam Deck 插件，在游戏模式下应用 Optiscaler 超分与帧生成 Mod | Steam Deck |
 | 2 | [Freedeck](https://github.com/panyiwei-home/Freedeck) | [![GitHub stars](https://img.shields.io/github/stars/panyiwei-home/Freedeck)](https://github.com/panyiwei-home/Freedeck) | Steamdeck插件 | 学习版游戏一站式平台 | Steam Deck  |
 | 3 | [FUT‑Trader](https://github.com/ckalgos/FUT-Trader) | [![GitHub stars](https://img.shields.io/github/stars/ckalgos/FUT-Trader)](https://github.com/ckalgos/FUT-Trader) | FIFA UT 工具 | FIFA UT 网页端交易助手，自动挂卖球员，带验证码求解 | Web |
 | 4 | [GoldHEN_Cheat_Repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository) | [![GitHub stars](https://img.shields.io/github/stars/GoldHEN/GoldHEN_Cheat_Repository)](https://github.com/GoldHEN/GoldHEN_Cheat_Repository) | PS4金手指 | PS4GoldHEN金手指 | 金手指 |
 | 5 | [Playnite](https://github.com/JosefNemec/Playnite) | [![GitHub stars](https://img.shields.io/github/stars/JosefNemec/Playnite)](https://github.com/JosefNemec/Playnite) | 游戏库管理器 | Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games. | Windows |
+| 6 | [decky-loader](https://github.com/SteamDeckHomebrew/decky-loader) | [![GitHub stars](https://img.shields.io/github/stars/SteamDeckHomebrew/decky-loader)](https://github.com/SteamDeckHomebrew/decky-loader) | Steamdeck插件商城 | Steam Deck 的插件商城，用来安装、管理 Decky 生态插件 | Steam Deck |
 
 ## 阅读 · 小说
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [kaf-cli](https://github.com/ystyle/kaf-cli) | [![GitHub stars](https://img.shields.io/github/stars/ystyle/kaf-cli)](https://github.com/ystyle/kaf-cli) | 电子书转换 | kaf-cli，把txt文本转成epub和mobi电子书的命令行工具(原TmdTextEpub) | 跨平台 |
-| 2 | [kaf-cli-gui](https://github.com/Mikachu2333/kaf-cli-gui) | [![GitHub stars](https://img.shields.io/github/stars/Mikachu2333/kaf-cli-gui)](https://github.com/Mikachu2333/kaf-cli-gui) | 电子书转换 | kaf-cli的衍生品，实现图形化界面、自动生成文字封面。txt2epub、mobi、azw3。aardio编写 | Windows |
+| 2 | [kaf-cli-gui](https://github.com/Mikachu2333/kaf-cli-gui) | [![GitHub stars](https://img.shields.io/github/stars/Mikachu2333/kaf-cli-gui)](https://github.com/Mikachu2333/kaf-cli-gui) | 电子书转换 | kaf-cli的衍生品，实现图形化界面、自动生成文字封面。txt2epub、mobi、azw3。 | Windows |
 | 3 | [XSReader](https://github.com/xiao99qiao/XSReader) | [![GitHub stars](https://img.shields.io/github/stars/xiao99qiao/XSReader)](https://github.com/xiao99qiao/XSReader) | 小说源 | 复刻 zqess/MyWebStorage，整合香色闺阁书源，爬虫每周自动更新书源 | 移动端  |
 
 ---
