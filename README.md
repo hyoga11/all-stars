@@ -27,7 +27,7 @@
 ## GitHub 相关
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [github-chinese](https://github.com/maboloshi/github-chinese) | [![GitHub stars](https://img.shields.io/github/stars/maboloshi/github-chinese)](https://github.com/maboloshi/github-chinese) | 浏览器脚本 | 网页版GitHub汉化功能，把界面翻译成中文，浏览器需安装Tampermonkey使用此脚本 | 浏览器 |
+| 1 | [github-chinese](https://github.com/maboloshi/github-chinese) | [![GitHub stars](https://img.shields.io/github/stars/maboloshi/github-chinese)](https://github.com/maboloshi/github-chinese) | 汉化 | 网页版GitHub汉化功能，把界面翻译成中文，浏览器需安装Tampermonkey使用此脚本 | 浏览器 |
 | 2 | [HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | [![GitHub stars](https://img.shields.io/github/stars/521xueweihan/HelloGitHub)](https://github.com/521xueweihan/HelloGitHub) | GitHub汇总 | 分享有趣、入门级开源项目，发掘优质开源仓库 | GitHub网页 |
 
 ## iOS 越狱 · 侧载
