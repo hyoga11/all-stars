@@ -63,8 +63,8 @@
 ## 安卓 · 模块
 | 序号 | 项目 | Star | 类型 / 用途 | 简介 | 平台 / 备注 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [DmPurify](https://github.com/qxzs2021/DmPurify) | [![GitHub stars](https://img.shields.io/github/stars/qxzs2021/DmPurify)](https://github.com/qxzs2021/DmPurify) | LSPosed模块 | 动漫共和国（Android）的 LSPosed 模块，附带应用内净化面板示例 | Android |
-| 2 | [ApplistDetector](https://github.com/Dr-TSNG/ApplistDetector) | [![GitHub stars](https://img.shields.io/github/stars/Dr-TSNG/ApplistDetector)](https://github.com/Dr-TSNG/ApplistDetector) | 检测库 | 检测可疑应用库，可识别 Magisk 等风险程序 | Android |
+| 1 | [ApplistDetector](https://github.com/Dr-TSNG/ApplistDetector) | [![GitHub stars](https://img.shields.io/github/stars/Dr-TSNG/ApplistDetector)](https://github.com/Dr-TSNG/ApplistDetector) | 检测库 | 检测可疑应用库，可识别 Magisk 等风险程序 | Android |
+| 2 | [DmPurify](https://github.com/qxzs2021/DmPurify) | [![GitHub stars](https://img.shields.io/github/stars/qxzs2021/DmPurify)](https://github.com/qxzs2021/DmPurify) | LSPosed模块 | 动漫共和国（Android）的 LSPosed 模块，附带应用内净化面板示例 | Android |
 | 3 | [Hide-My-Applist](https://github.com/Dr-TSNG/Hide-My-Applist) | [![GitHub stars](https://img.shields.io/github/stars/Dr-TSNG/Hide-My-Applist)](https://github.com/Dr-TSNG/Hide-My-Applist) | LSPosed模块 | Xposed 模块，拦截应用列表检测，隐藏可疑应用 | Android |
 | 4 | [LSPosed](https://github.com/LSPosed/LSPosed) | [![GitHub stars](https://img.shields.io/github/stars/LSPosed/LSPosed)](https://github.com/LSPosed/LSPosed) | 框架 | 现代 Xposed 运行框架，用来加载各类 Xposed 模块 | Android |
 | 5 | [Magisk](https://github.com/topjohnwu/Magisk) | [![GitHub stars](https://img.shields.io/github/stars/topjohnwu/Magisk)](https://github.com/topjohnwu/Magisk) | Root 框架 | Android 无系统修改 Root 管理框架，支持 Zygisk、模块挂载 | Android |
